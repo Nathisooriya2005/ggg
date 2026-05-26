@@ -27,8 +27,6 @@ export function Hero() {
           <div className="mt-10">
             <BookingForm />
           </div>
-
-
         </div>
       </div>
     </section>
